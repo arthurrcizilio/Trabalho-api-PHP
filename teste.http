@@ -1,0 +1,12 @@
+POST http://localhost/api_noite/api.php
+Content-Type: application/json
+
+{
+    "nome": "henrique silva",
+    "email": "henrique@gmail.com",
+    "senha": "senha123",
+    "telefone": "31985560697",
+    "endereco": "Rua A, 123",
+    "estado": "MG",
+    "data_nascimento": "1990-01-01"
+}
